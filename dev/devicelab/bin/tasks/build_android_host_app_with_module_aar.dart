@@ -381,7 +381,7 @@ class ModuleTest {
         // Shouldn't be missing since we already checked it exists above.
         final ArchiveFile? noticesFile = apk.findFile('assets/flutter_assets/NOTICES.Z');
 
-        final licenseData = noticesFile?.content as Uint8List?;
+        final licenseData = noticesFile?.content;
         if (licenseData == null) {
           return TaskResult.failure('Invalid license file.');
         }
